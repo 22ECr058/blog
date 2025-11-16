@@ -1,0 +1,118 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #83a4d4, #b6fbff);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  background: rgba(255, 255, 255, 0.9);
+  max-width: 500px;
+  width: 90%;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 70%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #aaa;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  background-color: #0077b6;
+  color: white;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #005f87;
+}
+
+.weather-current {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.weather-current .city-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.weather-current .temp {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+.weather-current .desc {
+  font-size: 1.2rem;
+  text-transform: capitalize;
+}
+
+.weather-current .details {
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 15px;
+}
+
+.forecast .card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.forecast .card .day {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.forecast .card .icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.forecast .card .temp {
+  font-size: 1.2rem;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
